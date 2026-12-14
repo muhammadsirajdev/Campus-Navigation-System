@@ -1,0 +1,17 @@
+{
+  "name": "smart-campus-rest-api",
+  "version": "1.0.0",
+  "description": "Assignment 3 REST API reused by the Assignment 4 Angular client",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "seed": "node --env-file=.env seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0"
+  }
+}
